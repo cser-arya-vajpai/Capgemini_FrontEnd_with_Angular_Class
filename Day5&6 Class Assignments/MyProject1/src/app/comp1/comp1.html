@@ -1,0 +1,52 @@
+<!-- <p>Component 1 Working!</p>
+<h1>{{ name }}</h1>
+<button (click)="click()">CLICK ME</button>
+
+<input type="text" (change)="inputValChange($event.target.value)" />
+<app-child-component nameGiven="names" (data)="handleData($event)"></app-child-component>
+<app-child-component-two></app-child-component-two>
+<p>{{ d }}</p> -->
+
+<h1
+  [ngClass]="{
+    classA: applyClass,
+    classB: !applyClass,
+  }"
+>
+  NG CLASS
+</h1>
+
+<h1
+  [ngStyle]="{
+    'background-color': applyStyle ? 'hotpink' : 'yellowgreen',
+    border: applyStyle ? '5px dotted black' : '5px solid black',
+    color: applyStyle ? 'white' : 'black',
+  }"
+>
+  NG STYLE
+</h1>
+
+<button (click)="shouldApply()">Click to change</button>
+
+<button (click)="toggleStyle()">Change Style</button>
+
+<p>====Control Block Implementation====</p>
+@if (applyClass) {
+  <h1>Condition is true</h1>
+} @else {
+  <h1>Condition is false</h1>
+}
+<button (click)="shouldApply()"></button>
+
+<ul>
+  @for (item of arr; track $index) {
+    <li>{{ item }}</li>
+  } @empty {
+    <h1>nothing to display</h1>
+  }
+</ul>
+<ol>
+  <li *ngFor="let ele; ef: arr">{{ ele }}</li>
+</ol>
+
+<!--create a table using @for and @ngfor -->
