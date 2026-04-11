@@ -1,0 +1,11 @@
+<p>adduser works!</p>
+
+<form (ngSubmit)="handleSubmit()">
+  <div>
+    <input type="text" [(ngModel)]="name" name="name" placeholder="Enter your name" />
+    <input type="text" [(ngModel)]="role" name="role" placeholder="Enter Role" />
+    <input type="url" [(ngModel)]="image" name="image" placeholder="Image url" />
+
+    <button type="submit">Add User</button>
+  </div>
+</form>

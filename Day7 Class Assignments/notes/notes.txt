@@ -1,0 +1,10 @@
+To create multiple components:-  
+
+
+ROUTER LINK ACTIVE
+
+ROUTER LINK ACTIVE OPTIONS
+(whats the difference between both)
+
+
+ANGULAR MATERIAL

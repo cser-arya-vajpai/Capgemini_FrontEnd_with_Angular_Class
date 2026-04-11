@@ -1,0 +1,7 @@
+<p>displayuser works!</p>
+
+<div *ngFor="let user of users">
+  <img [src]="user.image" width="150" />
+  <p>NAME: {{ user.name }}</p>
+  <p>ROLE: {{ user.role }}</p>
+</div>
